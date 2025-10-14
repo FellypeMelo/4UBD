@@ -1,0 +1,250 @@
+2025-10-13 21:46:24,675 - [STJ---IACs] - INFO - Navegador visual iniciado com configuração de download automático.
+2025-10-13 21:46:24,676 - [STJ---IACs] - INFO - Iniciando rotina de coleta para: STJ - IACs
+2025-10-13 21:46:24,682 - [STJ---Repetitivos] - INFO - Navegador visual iniciado com configuração de download automático.
+2025-10-13 21:46:24,682 - [STJ---Repetitivos] - INFO - Iniciando rotina de coleta para: STJ - Repetitivos
+2025-10-13 21:46:24,751 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Navegador visual iniciado com configuração de download automático.
+2025-10-13 21:46:24,751 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Iniciando rotina de exportação para: STF - Jurisprudência Repercussão Geral
+2025-10-13 21:46:24,943 - [STF---Súmulas-Vinculantes] - INFO - Navegador visual iniciado com configuração de download automático.
+2025-10-13 21:46:24,943 - [STF---Súmulas-Vinculantes] - INFO - Iniciando: STF - Súmulas Vinculantes
+2025-10-13 21:46:25,986 - [STJ---IACs] - INFO - Garantindo que todos os filtros de tipo estejam desmarcados antes de começar.
+2025-10-13 21:46:26,187 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Aguardando pelo elemento: Checkbox 'ComRG' (css selector: #tipoComRG)
+2025-10-13 21:46:26,188 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Dropdown Ramo do Direito (css selector: #ramo-direito)
+2025-10-13 21:46:26,214 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Dropdown Ramo do Direito' encontrado.
+2025-10-13 21:46:26,216 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Elemento 'Checkbox 'ComRG'' encontrado.
+2025-10-13 21:46:26,219 - [STJ---IACs] - INFO - Desmarcando checkbox 'Todos'.
+2025-10-13 21:46:26,251 - [STJ---Repetitivos] - INFO - Garantindo que todos os filtros de tipo estejam desmarcados antes de começar.
+2025-10-13 21:46:26,258 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Aguardando pelo elemento: Botão 'Pesquisar' (css selector: #botao-pesquisar)
+2025-10-13 21:46:26,280 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Elemento 'Botão 'Pesquisar'' encontrado.
+2025-10-13 21:46:26,283 - [STJ---Repetitivos] - INFO - Desmarcando checkbox 'Todos'.
+2025-10-13 21:46:26,313 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Botão 'Pesquisar' clicado via JavaScript.
+2025-10-13 21:46:26,313 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Aguardando pelo elemento: Botão 'Exportar Dados' (css selector: #btn-exportar-dados)
+2025-10-13 21:46:26,387 - [STJ---IACs] - INFO - Aguardando pelo elemento: Checkbox alvo 'Coletar Todas as IACs' (css selector: input[name='tipo_pesquisa'][value='I'])
+2025-10-13 21:46:26,398 - [STJ---IACs] - INFO - Elemento 'Checkbox alvo 'Coletar Todas as IACs'' encontrado.
+2025-10-13 21:46:26,399 - [STJ---Repetitivos] - INFO - Aguardando pelo elemento: Checkbox alvo 'Coletar Todos os Temas Repetitivos' (css selector: input[name='tipo_pesquisa'][value='T'])
+2025-10-13 21:46:26,405 - [STJ---IACs] - INFO - Marcando o checkbox alvo: input[name='tipo_pesquisa'][value='I']
+2025-10-13 21:46:26,409 - [STJ---Repetitivos] - INFO - Elemento 'Checkbox alvo 'Coletar Todos os Temas Repetitivos'' encontrado.
+2025-10-13 21:46:26,416 - [STJ---Repetitivos] - INFO - Marcando o checkbox alvo: input[name='tipo_pesquisa'][value='T']
+2025-10-13 21:46:26,427 - [STJ---IACs] - INFO - Aguardando pelo elemento: Botão 'Pesquisar' (css selector: input[type='submit'][value='Pesquisar'])
+2025-10-13 21:46:26,436 - [STJ---Repetitivos] - INFO - Aguardando pelo elemento: Botão 'Pesquisar' (css selector: input[type='submit'][value='Pesquisar'])
+2025-10-13 21:46:26,437 - [STJ---IACs] - INFO - Elemento 'Botão 'Pesquisar'' encontrado.
+2025-10-13 21:46:26,449 - [STJ---Repetitivos] - INFO - Elemento 'Botão 'Pesquisar'' encontrado.
+2025-10-13 21:46:26,525 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Administrativo' no dropdown.
+2025-10-13 21:46:26,525 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:26,551 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:26,627 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:26,638 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:26,653 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:29,654 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:29,662 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:29,671 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 15 súmulas para 'Administrativo'.
+2025-10-13 21:46:29,700 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 44 (Administrativo)
+2025-10-13 21:46:29,722 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 42 (Administrativo)
+2025-10-13 21:46:29,743 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 43 (Administrativo)
+2025-10-13 21:46:29,764 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 49 (Administrativo)
+2025-10-13 21:46:29,785 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 55 (Administrativo)
+2025-10-13 21:46:29,806 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 51 (Administrativo)
+2025-10-13 21:46:29,828 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 3 (Administrativo)
+2025-10-13 21:46:29,849 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 4 (Administrativo)
+2025-10-13 21:46:29,869 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 5 (Administrativo)
+2025-10-13 21:46:29,890 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 13 (Administrativo)
+2025-10-13 21:46:29,911 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 15 (Administrativo)
+2025-10-13 21:46:29,932 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 16 (Administrativo)
+2025-10-13 21:46:29,952 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 20 (Administrativo)
+2025-10-13 21:46:29,975 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 34 (Administrativo)
+2025-10-13 21:46:29,995 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 37 (Administrativo)
+2025-10-13 21:46:29,995 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Civil' no dropdown.
+2025-10-13 21:46:29,995 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:30,000 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:30,053 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:30,059 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:30,066 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:33,067 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:33,073 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:33,081 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 1 súmulas para 'Civil'.
+2025-10-13 21:46:33,087 - [STF---Súmulas-Vinculantes] - WARNING - Não foi possível encontrar o NÚMERO da súmula no item 1 para 'Civil'.
+2025-10-13 21:46:33,094 - [STF---Súmulas-Vinculantes] - WARNING - Não foi possível encontrar o RESUMO da súmula no item 1 para 'Civil'.
+2025-10-13 21:46:33,094 - [STF---Súmulas-Vinculantes] - ERROR - Item 1 para 'Civil' foi pulado por não ter um número de súmula (extração falhou).
+2025-10-13 21:46:33,094 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Constitucional' no dropdown.
+2025-10-13 21:46:33,094 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:33,100 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:33,154 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:33,160 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:33,168 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:34,116 - [STJ---Repetitivos] - INFO - Aguardando pelo elemento: Dropdown 'Resultados por Página' (css selector: #quantidadeResultadosPorPagina)
+2025-10-13 21:46:34,142 - [STJ---Repetitivos] - INFO - Elemento 'Dropdown 'Resultados por Página'' encontrado.
+2025-10-13 21:46:35,037 - [STJ---IACs] - INFO - Aguardando pelo elemento: Dropdown 'Resultados por Página' (css selector: #quantidadeResultadosPorPagina)
+2025-10-13 21:46:35,062 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Elemento 'Botão 'Exportar Dados'' encontrado.
+2025-10-13 21:46:35,077 - [STJ---IACs] - INFO - Elemento 'Dropdown 'Resultados por Página'' encontrado.
+2025-10-13 21:46:35,206 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Botão 'Exportar Dados' clicado via JavaScript.
+2025-10-13 21:46:35,206 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Aguardando a conclusão do download do arquivo .xls...
+2025-10-13 21:46:36,169 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:36,176 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:36,183 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 14 súmulas para 'Constitucional'.
+2025-10-13 21:46:36,235 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 46 (Constitucional)
+2025-10-13 21:46:36,263 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 54 (Constitucional)
+2025-10-13 21:46:36,296 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 60 (Constitucional)
+2025-10-13 21:46:36,325 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 1 (Constitucional)
+2025-10-13 21:46:36,354 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 2 (Constitucional)
+2025-10-13 21:46:36,393 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 7 (Constitucional)
+2025-10-13 21:46:36,444 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 11 (Constitucional)
+2025-10-13 21:46:36,473 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 14 (Constitucional)
+2025-10-13 21:46:36,507 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 17 (Constitucional)
+2025-10-13 21:46:36,536 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 18 (Constitucional)
+2025-10-13 21:46:36,566 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 21 (Constitucional)
+2025-10-13 21:46:36,597 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 25 (Constitucional)
+2025-10-13 21:46:36,622 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 28 (Constitucional)
+2025-10-13 21:46:36,649 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 61 (Constitucional)
+2025-10-13 21:46:36,649 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Empresarial' no dropdown.
+2025-10-13 21:46:36,650 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:36,656 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:36,747 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:36,754 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:36,766 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:39,731 - [STJ---Repetitivos] - INFO - Aguardando o carregamento de todos os resultados...
+2025-10-13 21:46:39,732 - [STJ---Repetitivos] - INFO - Aguardando pelo elemento: Último documento da lista (css selector: .container.containerDocumento:last-child)
+2025-10-13 21:46:39,746 - [STJ---Repetitivos] - INFO - Elemento 'Último documento da lista' encontrado.
+2025-10-13 21:46:39,767 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:39,773 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:39,780 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 1 súmulas para 'Empresarial'.
+2025-10-13 21:46:39,787 - [STF---Súmulas-Vinculantes] - WARNING - Não foi possível encontrar o NÚMERO da súmula no item 1 para 'Empresarial'.
+2025-10-13 21:46:39,794 - [STF---Súmulas-Vinculantes] - WARNING - Não foi possível encontrar o RESUMO da súmula no item 1 para 'Empresarial'.
+2025-10-13 21:46:39,794 - [STF---Súmulas-Vinculantes] - ERROR - Item 1 para 'Empresarial' foi pulado por não ter um número de súmula (extração falhou).
+2025-10-13 21:46:39,794 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Internacional' no dropdown.
+2025-10-13 21:46:39,794 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:39,800 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:39,857 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:39,886 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:39,894 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:41,212 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Download concluído: RepercussaoGeral.xls
+2025-10-13 21:46:41,212 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Iniciando conversao para JSON: RepercussaoGeral.xls
+2025-10-13 21:46:41,212 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Tentando ler o arquivo como XLS com engine 'xlrd'
+2025-10-13 21:46:41,222 - [STF---Jurisprudência-Repercussão-Geral] - WARNING - Falha ao ler como XLS. O arquivo parece ser HTML. Tentando ler como HTML.
+2025-10-13 21:46:41,533 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Arquivo lido com sucesso como tabela HTML.
+2025-10-13 21:46:41,536 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Colunas encontradas: ['Tema', 'Leading Case', 'Relator', 'Título', 'Descrição', 'Assuntos', 'Manifestação', 'Acórdão', 'Plenário Virtual', 'Há Repercussão', 'Data do Julgamento', 'Situação do Tema', 'Tese', 'Data da Tese', 'Observação']
+2025-10-13 21:46:41,547 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Conversao concluida: 952 registros convertidos
+2025-10-13 21:46:41,747 - [STJ---Repetitivos] - INFO - Iniciando coleta otimizada de documentos via JavaScript.
+2025-10-13 21:46:41,782 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Dados salvos com sucesso em: dados_stf_-_jurisprudência_repercussão_geral.json
+2025-10-13 21:46:42,319 - [STJ---Repetitivos] - INFO - Coleta otimizada concluída. 1385 documentos processados.
+2025-10-13 21:46:42,411 - [STJ---IACs] - INFO - Aguardando o carregamento de todos os resultados...
+2025-10-13 21:46:42,411 - [STJ---IACs] - INFO - Aguardando pelo elemento: Último documento da lista (css selector: .container.containerDocumento:last-child)
+2025-10-13 21:46:42,422 - [STJ---IACs] - INFO - Elemento 'Último documento da lista' encontrado.
+2025-10-13 21:46:42,824 - [STJ---Repetitivos] - INFO - Dados salvos com sucesso em: dados_stj_-_repetitivos.json
+2025-10-13 21:46:42,895 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:42,901 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:42,909 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 1 súmulas para 'Internacional'.
+2025-10-13 21:46:42,916 - [STF---Súmulas-Vinculantes] - WARNING - Não foi possível encontrar o NÚMERO da súmula no item 1 para 'Internacional'.
+2025-10-13 21:46:42,923 - [STF---Súmulas-Vinculantes] - WARNING - Não foi possível encontrar o RESUMO da súmula no item 1 para 'Internacional'.
+2025-10-13 21:46:42,924 - [STF---Súmulas-Vinculantes] - ERROR - Item 1 para 'Internacional' foi pulado por não ter um número de súmula (extração falhou).
+2025-10-13 21:46:42,924 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Militar' no dropdown.
+2025-10-13 21:46:42,924 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:42,930 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:42,996 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:43,003 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:43,012 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:43,973 - [STF---Jurisprudência-Repercussão-Geral] - INFO - Navegador fechado.
+2025-10-13 21:46:44,422 - [STJ---IACs] - INFO - Iniciando coleta otimizada de documentos via JavaScript.
+2025-10-13 21:46:44,433 - [STJ---IACs] - INFO - Coleta otimizada concluída. 21 documentos processados.
+2025-10-13 21:46:44,452 - [STJ---IACs] - INFO - Dados salvos com sucesso em: dados_stj_-_iacs.json
+2025-10-13 21:46:45,008 - [STJ---Repetitivos] - INFO - Navegador fechado.
+2025-10-13 21:46:46,013 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:46,020 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:46,029 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 1 súmulas para 'Militar'.
+2025-10-13 21:46:46,059 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 6 (Militar)
+2025-10-13 21:46:46,059 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Penal' no dropdown.
+2025-10-13 21:46:46,059 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:46,069 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:46,127 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:46,134 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:46,142 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:46,605 - [STJ---IACs] - INFO - Navegador fechado.
+2025-10-13 21:46:49,142 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:49,147 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:49,153 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 2 súmulas para 'Penal'.
+2025-10-13 21:46:49,174 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 24 (Penal)
+2025-10-13 21:46:49,194 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 26 (Penal)
+2025-10-13 21:46:49,194 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Previdenciário' no dropdown.
+2025-10-13 21:46:49,194 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:49,199 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:49,247 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:49,252 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:49,260 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:52,260 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:52,266 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:52,271 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 1 súmulas para 'Previdenciário'.
+2025-10-13 21:46:52,292 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 33 (Previdenciário)
+2025-10-13 21:46:52,292 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Processual Civil' no dropdown.
+2025-10-13 21:46:52,293 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:52,297 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:52,353 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:52,359 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:52,366 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:55,366 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:55,372 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:55,378 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 6 súmulas para 'Processual Civil'.
+2025-10-13 21:46:55,399 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 47 (Processual Civil)
+2025-10-13 21:46:55,417 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 38 (Processual Civil)
+2025-10-13 21:46:55,437 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 39 (Processual Civil)
+2025-10-13 21:46:55,455 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 27 (Processual Civil)
+2025-10-13 21:46:55,475 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 10 (Processual Civil)
+2025-10-13 21:46:55,494 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 36 (Processual Civil)
+2025-10-13 21:46:55,494 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Processual do Trabalho' no dropdown.
+2025-10-13 21:46:55,494 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:55,500 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:55,547 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:55,552 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:55,562 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:46:58,562 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:46:58,567 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:58,573 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 3 súmulas para 'Processual do Trabalho'.
+2025-10-13 21:46:58,594 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 53 (Processual do Trabalho)
+2025-10-13 21:46:58,612 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 22 (Processual do Trabalho)
+2025-10-13 21:46:58,632 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 23 (Processual do Trabalho)
+2025-10-13 21:46:58,632 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Processual Penal' no dropdown.
+2025-10-13 21:46:58,633 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:46:58,637 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:58,683 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:46:58,688 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:46:58,695 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:47:01,696 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:47:01,701 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:47:01,707 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 3 súmulas para 'Processual Penal'.
+2025-10-13 21:47:01,728 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 45 (Processual Penal)
+2025-10-13 21:47:01,748 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 56 (Processual Penal)
+2025-10-13 21:47:01,767 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 35 (Processual Penal)
+2025-10-13 21:47:01,767 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Trabalhista' no dropdown.
+2025-10-13 21:47:01,767 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:47:01,772 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:47:01,822 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:47:01,828 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:47:01,836 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:47:04,837 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:47:04,860 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:47:04,865 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 1 súmulas para 'Trabalhista'.
+2025-10-13 21:47:04,872 - [STF---Súmulas-Vinculantes] - WARNING - Não foi possível encontrar o NÚMERO da súmula no item 1 para 'Trabalhista'.
+2025-10-13 21:47:04,891 - [STF---Súmulas-Vinculantes] - WARNING - Não foi possível encontrar o RESUMO da súmula no item 1 para 'Trabalhista'.
+2025-10-13 21:47:04,891 - [STF---Súmulas-Vinculantes] - ERROR - Item 1 para 'Trabalhista' foi pulado por não ter um número de súmula (extração falhou).
+2025-10-13 21:47:04,891 - [STF---Súmulas-Vinculantes] - INFO - Selecionando 'Tributário' no dropdown.
+2025-10-13 21:47:04,891 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #ramo-direito)
+2025-10-13 21:47:04,896 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:47:04,947 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #botao-pesquisar)
+2025-10-13 21:47:04,952 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:47:04,962 - [STF---Súmulas-Vinculantes] - INFO - Botão 'Pesquisar' clicado.
+2025-10-13 21:47:07,963 - [STF---Súmulas-Vinculantes] - INFO - Aguardando pelo elemento: Elemento (css selector: #resultado-sumulas-vinc)
+2025-10-13 21:47:07,968 - [STF---Súmulas-Vinculantes] - INFO - Elemento 'Elemento' encontrado.
+2025-10-13 21:47:07,975 - [STF---Súmulas-Vinculantes] - INFO - Encontradas 14 súmulas para 'Tributário'.
+2025-10-13 21:47:07,996 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 12 (Tributário)
+2025-10-13 21:47:08,016 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 58 (Tributário)
+2025-10-13 21:47:08,036 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 41 (Tributário)
+2025-10-13 21:47:08,056 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 8 (Tributário)
+2025-10-13 21:47:08,077 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 32 (Tributário)
+2025-10-13 21:47:08,100 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 40 (Tributário)
+2025-10-13 21:47:08,119 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 48 (Tributário)
+2025-10-13 21:47:08,139 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 52 (Tributário)
+2025-10-13 21:47:08,185 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 29 (Tributário)
+2025-10-13 21:47:08,207 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 19 (Tributário)
+2025-10-13 21:47:08,229 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 57 (Tributário)
+2025-10-13 21:47:08,248 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 50 (Tributário)
+2025-10-13 21:47:08,266 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 31 (Tributário)
+2025-10-13 21:47:08,286 - [STF---Súmulas-Vinculantes] - INFO - Coletado: Súmula Vinculante 62 (Tributário)
+2025-10-13 21:47:08,298 - [STF---Súmulas-Vinculantes] - INFO - Dados salvos com sucesso em: dados_stf_-_súmulas_vinculantes.json
+2025-10-13 21:47:10,471 - [STF---Súmulas-Vinculantes] - INFO - Navegador fechado.
