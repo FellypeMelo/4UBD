@@ -1,0 +1,11 @@
+Arquivos gerados pelos notebooks
+dados/
+
+Arquivos de ambiente Python
+/venv
+/.env
+pycache/
+*.pyc
+
+Arquivos de Jupyter Notebook
+.ipynb_checkpoints
